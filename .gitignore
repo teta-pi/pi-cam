@@ -33,3 +33,6 @@ web-build/
 .idea/
 .vscode/
 *.swp
+
+# Per-machine Claude Code permissions (not for git; 5.27)
+.claude/settings.local.json
