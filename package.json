@@ -83,7 +83,8 @@
     "metro-source-map": "0.83.8",
     "metro-symbolicate": "0.83.8",
     "metro-transform-plugins": "0.83.8",
-    "metro-transform-worker": "0.83.8"
+    "metro-transform-worker": "0.83.8",
+    "tar": "8.1.8"
   },
   "private": true
 }
