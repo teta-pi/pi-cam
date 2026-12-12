@@ -35,4 +35,5 @@ web-build/
 *.swp
 
 # Per-machine Claude Code permissions (not for git; 5.27)
+.claude/settings.json
 .claude/settings.local.json
